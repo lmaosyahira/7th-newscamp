@@ -412,7 +412,10 @@ document.addEventListener('DOMContentLoaded', () => {
           image: "assets/SETH AKMAL.png"
         }
       ],
-      gallery: [],
+      gallery: Array.from({ length: 25 }, (_, i) => {
+        const num = String(i + 1).padStart(2, '0');
+        return `assets/NEWSCAMP_${num}.jpg`;
+      }),
       newsLink: "tab-news"
     }
   };
@@ -454,14 +457,17 @@ document.addEventListener('DOMContentLoaded', () => {
         
         <div class="slideshow-container">
           <div class="slideshow-track" id="slideshow-track">
-            ${data.gallery.map((_, index) => {
-              const num = index + 1;
+            ${data.gallery.map((imgSrc, index) => {
+              const lowerSrc = imgSrc.replace(/\.JPG$/i, '.jpg');
+              const upperSrc = imgSrc.replace(/\.jpg$/i, '.JPG');
+              const jpegSrc = imgSrc.replace(/\.(jpg|JPG)$/i, '.jpeg');
+              const pngSrc = imgSrc.replace(/\.(jpg|JPG)$/i, '.png');
               return `
                 <div class="slide ${index === 0 ? 'active' : ''}">
-                  <img src="assets/ECOLLOQUIUM_PHOTOS (${num}).jpg" 
-                       alt="Colloquium Slide ${num}" 
+                  <img src="${imgSrc}" 
+                       alt="${data.title} Slide ${index + 1}" 
                        class="slide-img" 
-                       onerror="this.onerror=function(){ this.onerror=function(){ this.src='assets/dummy_photo.jpg'; }; this.src='assets/ECOLLOQUIUM_PHOTOS (${num}).png'; }; this.src='assets/ECOLLOQUIUM_PHOTOS (${num}).JPG';">
+                       onerror="this.onerror=function(){ this.onerror=function(){ this.onerror=function(){ this.onerror=function(){ this.src='assets/dummy_photo.jpg'; }; this.src='${pngSrc}'; }; this.src='${jpegSrc}'; }; this.src='${lowerSrc}'; }; this.src='${upperSrc}';">
                 </div>
               `;
             }).join('')}
