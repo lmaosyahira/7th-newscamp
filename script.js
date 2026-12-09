@@ -256,7 +256,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
           ` : advisorImage ? `
             <div class="profile-avatar-wrap">
-              <img src="${advisorImage}" alt="${currentData.advisor.name}" class="profile-avatar" onerror="this.src='assets/dummy_photo.jpg';">
+              <img src="${advisorImage}" alt="${currentData.advisor.name}" class="profile-avatar" onerror="this.src='assets/ADVISOR.JPG';">
             </div>
           ` : ''}
           <div class="profile-team-tag">${currentData.advisor.team}</div>
