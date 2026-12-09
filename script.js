@@ -154,7 +154,7 @@ document.addEventListener('DOMContentLoaded', () => {
         name: "AZLINAWATI BINTI NGAINON",
         team: "EDITORIAL ADVISORY BOARD",
         isHod: false,
-        image: "assets/ADVISOR_EVENT.jpg"
+        image: "assets/ADVISOR.JPG"
       },
       subtabs: [
         { id: "all", label: "All Editorial" },
