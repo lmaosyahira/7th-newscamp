@@ -720,24 +720,224 @@ document.addEventListener('DOMContentLoaded', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const newsPlusArticlesData = {
+    'newsplus-1': {
+      badge: 'LAPORAN RAPPORTEUR • SESI KEDUA',
+      headline: 'Penceritaan Visual, Ketepatan Detik dan Ketahanan Mental dalam Kewartawanan Foto',
+      meta: 'SHAH ALAM | 03 NOVEMBER 2026 • Oleh Ammar Afif',
+      mainImage: 'assets/rapporteur_bm_sesi2.jpg',
+      mainCaption: 'Panel jemputan, Aizuddin Saad (kanan) dan Moderator, Nur Amira Afrina Muhammad Hafizul Feisal (kiri) membincangkan penceritaan visual, susunan foto dan kewartawanan penyelesaian ketika sesi kedua e-Kolokium Kewartawanan ke-54.',
+      lead: 'Sesi kedua e-Kolokium Kewartawanan ke-54 anjuran pelajar tahun akhir Sarjana Muda Komunikasi Massa (Kepujian) Kewartawanan, Fakulti Komunikasi dan Pengajian Media, Universiti Teknologi MARA (UiTM) Shah Alam yang berlangsung pada 3 November 2026 memberi tumpuan kepada peranan kritikal penceritaan visual dalam landskap media moden.',
+      body: `
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Sesi ini menampilkan <strong>Nur Amira Afrina Muhammad Hafizul Feisal</strong>, wartawan <em>Ekonomi Rakyat</em> sebagai moderator serta panel jemputan, <strong>Mohd Aizuddin Akmal Saad</strong>, wartawan foto ternama. Sepanjang perkongsian tersebut, beliau yang mesra disapa Aizuddin berkongsi pengalaman sebenar di lapangan dengan memberi fokus kepada beberapa aspek utama dalam penghasilan karya kewartawanan foto:
+        </p>
+
+        <ul style="line-height: 1.8; color: #334155; margin: 1rem 0 1.25rem 1.5rem;">
+          <li>Penceritaan yang kemas.</li>
+          <li>Kepekaan membaca gerak geri subjek.</li>
+          <li>Empati terhadap komuniti sasar.</li>
+          <li>Ketahanan mental dalam menghasilkan karya foto.</li>
+        </ul>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Pengisian sesi ini memberi gambaran yang lebih efektif dan praktikal kepada para peserta tentang realiti sebenar dunia penceritaan visual serta cabaran bertugas di lapangan. Antara objektif utama e-kolokium yang diadakan secara dalam talian ini termasuk:
+        </p>
+
+        <ul style="line-height: 1.8; color: #334155; margin: 1rem 0 1.5rem 1.5rem;">
+          <li><strong>Memantapkan penceritaan visual melalui susunan foto dan kewartawanan penyelesaian:</strong> Membantu peserta memahami cara menyunting dan menyusun urutan gambar secara terancang supaya setiap foto saling melengkapi dan membentuk satu jalan cerita yang jelas.</li>
+          <li><strong>Menyerlahkan nilai empati dan kebersamaan komuniti:</strong> Menunjukkan bagaimana gambar mampu merakam kisah sebenar mangsa bencana dan krisis secara jujur, terutamanya melibatkan golongan wanita dan anak kecil.</li>
+          <li><strong>Menguasai teknik visual:</strong> Menekankan kepentingan membaca bahasa tubuh serta bermain dengan sudut kreatif seperti pantulan air yang dapat membantu menghasilkan karya yang ampuh.</li>
+        </ul>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Profil Panel</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          Kredibiliti beliau dalam mengupas topik ini bertitik-tolak daripada perjalanan kerjayanya yang panjang dalam bidang kewartawanan visual. Sepanjang tempoh tersebut, beliau telah merakam pelbagai peristiwa merangkumi perkembangan semasa, politik, konflik, krisis kemanusiaan, sukan, perniagaan, hiburan, mahupun kisah kehidupan seharian.
+        </p>
+
+        <h3 style="color: #0f172a; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.1rem; margin: 1.5rem 0 0.5rem;">Latar Belakang &amp; Kerjaya</h3>
+        <p style="line-height: 1.8; color: #334155;">
+          Mohd Aizuddin Akmal Saad (Aizuddin Saad) ialah seorang jurugambar di <em>New Straits Times Press (M) Berhad (NSTP)</em> dan pencerita visual berpengalaman lebih sedekad yang terkenal dengan keupayaan membuat keputusan editorial secara pantas sambil mengekalkan nilai kemanusiaan dalam setiap karya. Menamatkan pengajian Sijil Profesional dalam Kreatif Multimedia Animasi di Kolej Komuniti Segamat pada tahun 2005, perjalanan kerjaya beliau merangkumi:
+        </p>
+        <ul style="line-height: 1.8; color: #334155; margin: 0.75rem 0 1.25rem 1.5rem;">
+          <li>Memulakan langkah awal dalam industri sebagai pereka grafik di Indah Kreatif Sdn Bhd sebelum bekerja sebagai pereka bentuk grafik dan jurugambar bebas.</li>
+          <li>Berkhidmat sebagai jurugambar korporat dalaman di Permodalan Nasional Berhad (PNB).</li>
+          <li>Menyertai NSTP di Kuala Lumpur pada Januari 2009 sebagai Jurugambar Wartawan Kakitangan bagi menghasilkan gambar dan video untuk platform media cetak serta digital.</li>
+          <li>Bertugas sebagai jurugambar sambilan untuk <em>Thomson Reuters Pictures</em> (2010–2013), meliputi acara besar seperti MotoGP Malaysia di Sepang, perhimpunan aman di Kuala Lumpur, serta darurat jerebu di Muar pada tahun 2013.</li>
+        </ul>
+
+        <h3 style="color: #0f172a; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.1rem; margin: 1.5rem 0 0.5rem;">Penglibatan dalam Liputan Antarabangsa</h3>
+        <ul style="line-height: 1.8; color: #334155; margin: 0.75rem 0 1.25rem 1.5rem;">
+          <li>Gempa bumi di Hatay, Selatan Türkiye (2023)</li>
+          <li>Misi kemanusiaan di Sudan (2019)</li>
+          <li>Krisis kebuluran di Yaman (2018)</li>
+          <li>Bencana tsunami Selat Sunda serta gempa bumi dan tsunami Palu di Indonesia (2018)</li>
+          <li>Kisah pelarian Syria di Türkiye (2017)</li>
+          <li>Gempa bumi Aceh (2016)</li>
+          <li>Insiden pengeboman di Bangkok &amp; operasi mencari pesawat AirAsia QZ8501 yang terhempas (2015)</li>
+          <li>Misi kemanusiaan di Mogadishu (2012)</li>
+          <li>Pergolakan politik di Mesir (2011 dan 2013)</li>
+        </ul>
+
+        <h3 style="color: #0f172a; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.1rem; margin: 1.5rem 0 0.5rem;">Anugerah, Pencapaian &amp; Bengkel</h3>
+        <ul style="line-height: 1.8; color: #334155; margin: 0.75rem 0 1.5rem 1.5rem;">
+          <li><strong>Photo Creator of the Year</strong> di Kuala Lumpur Photography Festival (KLPF) 2025.</li>
+          <li><strong>Anugerah Institut Akhbar Malaysia (MPI):</strong> Pemenang Foto Esei Terbaik (2013), Pingat Emas (2017), serta Pingat Perak (2021 dan 2023).</li>
+          <li><strong>Pictures of the Year Asia (POY Asia 2023):</strong> Anugerah Kecemerlangan Kategori Aksi Sukan.</li>
+          <li><strong>Bengkel &amp; Latihan:</strong> Bengkel dan Festival Foto Angkor 2014 di Kemboja serta Bengkel Pelaporan Zon Konflik 2012 bersama wartawan pemenang Hadiah Pulitzer, Peter Arnett.</li>
+        </ul>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Kupasan Panel</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          Aizuddin menjelaskan bahawa kekuatan sesebuah laporan visual bukan sekadar terletak pada sekeping gambar yang cantik, tetapi pada bagaimana gambar tersebut disunting dan disusun mengikut turutan supaya penonton mudah memahami keseluruhan cerita. Melalui susunan yang kemas dan penggunaan pendekatan kewartawanan penyelesaian, jurugambar dapat menyampaikan isu masyarakat serta usaha pemulihan komuniti dengan lebih jelas dan teratur.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Ketika memaparkan koleksi foto yang merakam kehidupan mangsa bencana dalam fasa pemulihan komuniti, Aizuddin menekankan betapa pentingnya nilai empati. Beliau berkongsi bahawa apabila lensa kamera memberi tumpuan kepada golongan yang lebih terkesan seperti kaum wanita dan anak kecil, gambar yang terhasil mampu merakam emosi yang lebih tulus serta menggambarkan semangat kebangkitan mereka selepas ditimpa musibah, sekali gus membina jalan cerita yang mudah dirasai oleh masyarakat.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Selain nilai kemanusiaan, beliau turut mengupas aspek teknikal dan estetika dalam kerja harian seorang jurugambar. Menurut beliau, kepekaan membaca bahasa tubuh subjek, menjaga komposisi dan berani mencuba sudut pandangan baharu sangat membantu menghidupkan sesuatu gambar. Sebagai contoh, beliau menunjukkan sekeping gambar pelumba basikal yang dirakam dari sudut rendah sehingga menampakkan pantulan jelas pada permukaan jalan yang basah, membuktikan bahawa kreativiti melihat persekitaran mampu menjadikan visual biasa kelihatan luar biasa. Beliau juga mengingatkan bahawa kemahiran teknikal perlu seiring dengan naluri untuk menjangka sesuatu kejadian lebih awal supaya tidak terlepas detik spontan yang berharga.
+        </p>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Hasil, Cabaran dan Pertimbangan Strategik</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          Berdasarkan pelbagai contoh fotografi dokumentari, politik dan sukan yang dipaparkan, penghasilan foto kewartawanan yang berkualiti memerlukan gabungan kemahiran teknikal, kepekaan terhadap persekitaran serta kemampuan menyampaikan emosi melalui visual. Pemilihan sudut, penyusunan gambar dan ketepatan masa turut menentukan keberkesanan sesebuah foto dalam menarik perhatian serta meninggalkan kesan mendalam kepada khalayak.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Dalam masa yang sama, sesi ini turut membuka mata peserta tentang tekanan emosi dan mental yang sering dilalui oleh jurugambar ketika membuat liputan bencana besar, konflik, dan berita tergempar. Berdasarkan pengalamannya sendiri bertugas di kawasan gempa bumi dan pergolakan awam, Aizuddin mengakui bahawa untuk terus menghasilkan kerja yang baik, seseorang jurugambar perlu menjaga fokus mental dan tidak ragu mendapatkan rawatan kaunseling bagi membantu mengurus kesan trauma selepas tugasan berat.
+        </p>
+
+        <h3 style="color: #0f172a; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.1rem; margin: 1.5rem 0 0.5rem;">Risiko Bergelar Wartawan Foto</h3>
+        <ul style="line-height: 1.8; color: #334155; margin: 0.75rem 0 1.5rem 1.5rem;">
+          <li><strong>Susunan foto yang bercelaru dan cerita yang samar:</strong> Memaparkan gambar secara rawak tanpa proses penyuntingan dan susunan yang teliti boleh mengelirukan penonton serta menghilangkan emosi sebenar sesuatu laporan.</li>
+          <li><strong>Kehilangan nilai berita:</strong> Kegagalan membaca bahasa tubuh atau menjangka pergerakan subjek dalam acara politik, sukan dan berita tergempar yang pantas boleh menyebabkan jurugambar terlepas momen yang bernilai tinggi.</li>
+          <li><strong>Kurang menjaga sensitiviti mangsa:</strong> Mengabaikan maruah dan perasaan subjek ketika merakam kisah pemulihan bencana atau konflik, terutamanya melibatkan golongan wanita dan kanak-kanak, akan menjejaskan keikhlasan cerita serta rasa empati penonton.</li>
+          <li><strong>Hilang fokus di lapangan:</strong> Pendedahan berterusan kepada suasana konflik, bencana, dan tekanan kerja tanpa persediaan minda serta sokongan kaunseling boleh menjejaskan kesihatan mental dan pertimbangan kerja seseorang jurugambar.</li>
+        </ul>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Rumusan</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          Beberapa aspek perlu diberi perhatian oleh pengamal media dan bakal jurugambar dalam menghasilkan karya kewartawanan foto yang berkualiti, beretika dan mampu menyampaikan mesej dengan berkesan:
+        </p>
+        <ul style="line-height: 1.8; color: #334155; margin: 0.75rem 0 1.25rem 1.5rem;">
+          <li><strong>Mengutamakan penyusunan foto dan teknik penceritaan visual:</strong> Jurugambar perlu menguasai kemahiran memilih, menyunting dan menyusun gambar mengikut urutan yang sesuai bagi memastikan jalan cerita lebih tersusun serta mudah difahami oleh khalayak.</li>
+          <li><strong>Memelihara maruah individu ketika membuat liputan:</strong> Pengamal media perlu mengamalkan pendekatan yang beretika dan menghormati privasi mangsa, khususnya ketika membuat liputan berkaitan krisis dan bencana, sambil mengetengahkan semangat serta kekuatan komuniti yang terjejas.</li>
+          <li><strong>Meningkatkan kepekaan dan kreativiti dalam fotografi:</strong> Jurugambar perlu sentiasa peka terhadap persekitaran, pergerakan dan ekspresi subjek bagi merakam detik yang bermakna melalui penggunaan sudut pandangan kreatif termasuk pantulan dan pencahayaan.</li>
+          <li><strong>Memberi perhatian terhadap kesihatan mental jurugambar:</strong> Organisasi media dan institusi pendidikan perlu mengambil serius aspek kesejahteraan mental petugas lapangan dengan menyediakan sokongan psikologi serta kemudahan kaunseling.</li>
+        </ul>
+      `
+    },
+    'newsplus-2': {
+      badge: 'LAPORAN RAPPORTEUR • KESELURUHAN SESI',
+      headline: 'Merangkul Solusi, Etika dan Kemanusiaan dalam Kewartawanan Moden',
+      meta: 'SHAH ALAM | 03 NOVEMBER 2026 • Oleh Ammar Afif',
+      mainImage: 'assets/rapporteur_bm_keseluruhan.jpg',
+      mainCaption: 'Sesi bergambar maya barisan panel jemputan, moderator Nur Amira Afrina, penasihat program Azlinawati Ngainon, ketua projek Jasmyn Zamri serta jawatankuasa penganjur e-Kolokium Kewartawanan ke-54.',
+      lead: 'e-Kolokium Kewartawanan ke-54 yang berlangsung pada 3 November 2026 melalui siaran langsung YouTube telah melabuhkan tirainya dengan penuh bermakna. Program anjuran pelajar tahun akhir kewartawanan Universiti Teknologi MARA (UiTM) Shah Alam ini menghimpunkan tiga tokoh pengamal media berpengalaman dari dalam dan luar negara.',
+      body: `
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Dikendalikan oleh moderator <strong>Nur Amira Afrina Muhammad Hafizul Feisal</strong>, kolokium kali ini menampilkan perkongsian daripada <strong>Kyuwon Lee</strong>, <strong>Mohd Aizuddin Akmal Saad</strong> dan <strong>Shamshahrin Shamsudin</strong> dalam merungkai masa depan kewartawanan penyelesaian, penceritaan visual, serta etika kewartawanan dalam era digital.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Secara keseluruhannya, kolokium ini dianjurkan untuk memberi pendedahan kepada peserta tentang praktik kewartawanan yang lebih seimbang, beretika dan berteraskan nilai kemanusiaan. Antara objektif utama keseluruhan program ini merangkumi:
+        </p>
+
+        <ul style="line-height: 1.8; color: #334155; margin: 1rem 0 1.5rem 1.5rem;">
+          <li><strong>Memperkasa kewartawanan penyelesaian berteraskan bukti:</strong> Memberi pendedahan tentang pelaporan usaha penyelesaian sesuatu isu secara adil dan telus tanpa unsur promosi atau perhubungan awam.</li>
+          <li><strong>Memantapkan penceritaan visual dan ketahanan mental di lapangan:</strong> Menjelaskan kepentingan penyusunan foto, kepekaan merakam detik spontan dan penjagaan kesihatan mental dalam menghasilkan karya kewartawanan foto yang berimpak.</li>
+          <li><strong>Memelihara etika kewartawanan dan nilai abadi fotografi pegun:</strong> Menegaskan kepentingan semakan fakta, perlindungan maruah subjek, dan peranan pementoran dalam memastikan kewartawanan profesional kekal relevan di tengah kebanjiran kandungan digital pantas.</li>
+        </ul>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Profil Moderator dan Barisan Panel</h2>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          <strong>Moderator — Nur Amira Afrina Muhammad Hafizul Feisal:</strong> Seorang wartawan ekonomi di <em>Ekonomi Rakyat</em> dan bekas Wartawan Multimedia di <em>Kinihalal</em> serta <em>Malaysiakini</em> yang merupakan graduan Ijazah Sarjana Muda Komunikasi Massa (Kepujian) Kewartawanan dari UiTM Shah Alam. Pengalaman beliau menghasilkan laporan khas, dokumentari video dan kandungan digital dalam dwibahasa membantu menghidupkan suasana perbincangan dua hala bersama ketiga-tiga panel jemputan dengan lebih lancar.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          <strong>Panel Pertama — Kyuwon Lee:</strong> Pengurus di <em>Solutions Journalism Network (SJN)</em> yang berpangkalan di Amerika Syarikat. Berkelulusan Sarjana Media, Budaya dan Komunikasi dari New York University serta penerima anugerah Fulbright, beliau aktif menerajui program latihan kewartawanan penyelesaian serta membina rangkaian kerjasama bersama bilik berita di lebih 20 buah negara, selain menerima Fulbright Graduate Study Award (2017), Mitchell Leaska Scholarship (2018), N3Con Fellowship daripada Columbia Journalism School (2019), dan Journalism &amp; Innovation Publication Fund (2021).
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          <strong>Panel Kedua — Mohd Aizuddin Akmal Saad (Aizuddin Saad):</strong> Jurugambar wartawan kakitangan di <em>New Straits Times Press (M) Berhad (NSTP)</em> sejak tahun 2009 serta bekas jurugambar sambilan <em>Thomson Reuters Pictures</em>. Berpengalaman luas membuat liputan bencana dan misi kemanusiaan antarabangsa seperti gempa bumi di Türkiye, kebuluran di Yaman, serta krisis pelarian di Sudan, beliau dinobatkan sebagai Pencipta Foto Terbaik Tahun Ini di Kuala Lumpur Photography Festival (KLPF) 2025, penerima Anugerah Institut Akhbar Malaysia (MPI) 2021 &amp; 2023, serta Anugerah Media Asia WAN-IFRA 2013.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          <strong>Panel Ketiga — Shamshahrin Shamsudin:</strong> Jurugambar wartawan veteran dan alumni Diploma Fotografi dari Institut Teknologi MARA (ITM) Shah Alam. Beliau memulakan kerjayanya di <em>The Star</em> sebelum berkhidmat dengan agensi berita antarabangsa <em>Agence France-Presse (AFP)</em> dan <em>European Pressphoto Agency (EPA)</em> dari tahun 1999 hingga 2014. Karyanya pernah diterbitkan dalam majalah antarabangsa seperti <em>Time</em>, <em>Life Magazine</em> dan <em>Asiaweek</em>, di samping aktif membimbing jurugambar muda serta menjadi juri pertandingan fotografi (2016, 2017, 2019 dan 2022).
+        </p>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Sorotan Perbincangan Keseluruhan Panel</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          Sepanjang program berlangsung, ketiga-tiga panel membawa perspektif yang saling melengkapi mengenai bagaimana wartawan dan jurugambar masa kini perlu berkarya secara bertanggungjawab. Dalam sesi pembukaan bersama <strong>Kyuwon Lee</strong>, perbincangan tertumpu kepada prinsip asas kewartawanan penyelesaian. Beliau menjelaskan bahawa kewartawanan penyelesaian bukan bertujuan mempromosikan atau memuji mana-mana pihak, sebaliknya memerlukan bukti yang kukuh, pendedahan tentang kekangan sesuatu inisiatif, serta pandangan daripada pihak yang bersikap skeptikal. Malah, dalam situasi di mana data rasmi sukar diperoleh, wartawan masih boleh menggunakan pendekatan kualitatif dengan menemu bual komuniti yang terjejas dan pakar dasar bagi menilai hala tuju sesuatu usaha penyelesaian.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Perbincangan kemudiannya beralih kepada dimensi visual dan kemanusiaan menerusi perkongsian <strong>Aizuddin Saad</strong>. Beliau menekankan bahawa kekuatan penceritaan visual bergantung pada pemilihan dan penyusunan gambar secara terancang bagi menghasilkan naratif yang jelas, termasuk menerusi pendekatan kewartawanan penyelesaian mudah alih. Berkongsi pengalaman merakam fasa pemulihan komuniti selepas bencana, Aizuddin menegaskan kepentingan memusatkan perhatian kepada golongan rentan seperti kaum wanita dan kanak-kanak agar emosi serta ketahanan mereka dapat disampaikan dengan jujur. Selain berkongsi teknik membaca bahasa tubuh, penggunaan <em>low angle reflection</em>, dan kepekaan menangkap detik pantas yang tidak dijangka, beliau turut mengingatkan tentang keperluan menjaga fokus mental dan mendapatkan rawatan kaunseling bagi membantu jurugambar menguruskan trauma selepas menjalankan tugasan berat.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Sesi terakhir bersama <strong>Shamshahrin Shamsudin</strong> pula mengupas perbezaan operasi antara media tempatan dan agensi berita antarabangsa, khususnya dari segi konteks budaya, penyuntingan, serta tekanan tempoh akhir merentas zon masa. Beliau turut berkongsi bagaimana pendekatan kewartawanan penyelesaian boleh diterapkan dalam fotografi dokumentari melalui siri <em>“Miskin Bandar”</em> yang menyoroti program perumahan bagi golongan gelandangan. Dalam dunia digital yang kini dipenuhi kandungan video pendek, Shamshahrin menegaskan bahawa sekeping gambar pegun masih memiliki kuasa luar biasa untuk merakam sejarah dan menyentuh emosi masyarakat dalam jangka masa panjang, seperti mana foto ikonik mangsa perang dan detik bersejarah politik negara. Beliau juga menekankan peranan pementoran dalam membimbing pelapis muda serta kepentingan menggunakan metafora visual seperti permainan bayang dan cahaya bagi melindungi identiti serta maruah subjek dalam liputan isu sensitif.
+        </p>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Cabaran dan Risiko Utama dalam Industri Media</h2>
+        <ul style="line-height: 1.8; color: #334155; margin: 0.75rem 0 1.5rem 1.5rem;">
+          <li><strong>Perangkap perhubungan awam dan penceritaan tidak seimbang:</strong> Melaporkan kejayaan sesuatu dasar atau inisiatif tanpa menyertakan kekangan serta suara pengkritik boleh menyebabkan laporan bertukar menjadi bahan promosi semata-mata dan mengelirukan khalayak.</li>
+          <li><strong>Cabaran etika dalam penghasilan kandungan:</strong> Lambakan pencipta kandungan bebas yang hanya mengejar jumlah tontonan tanpa terikat kepada peraturan semakan fakta dan etika kewartawanan berisiko menyebarkan maklumat tidak tepat serta menceroboh privasi individu.</li>
+          <li><strong>Susunan visual yang lemah dan pembingkaian tidak sensitif:</strong> Kegagalan menyusun urutan foto dengan baik atau menyebarkan gambar sensitif tanpa konteks kepsyen yang tepat boleh mengundang salah faham, fitnah, serta menjejaskan maruah golongan rentan.</li>
+          <li><strong>Tekanan psikologi dan keletihan mental di lapangan:</strong> Pendedahan berterusan kepada liputan konflik, bencana, dan tuntutan kerja pantas tanpa persediaan minda serta sokongan kaunseling boleh menjejaskan kesejahteraan mental dan pertimbangan editorial petugas media.</li>
+        </ul>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Rumusan, Hala Tuju dan Penutup Program</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          Secara keseluruhannya, perkongsian ketiga-tiga panel menunjukkan bahawa kewartawanan berkualiti pada hari ini menuntut gabungan pemikiran kritis, kemahiran teknikal yang kreatif, empati mendalam, serta pegangan etika yang teguh. Kewartawanan penyelesaian dan penceritaan visual bukan sekadar mendedahkan masalah yang berlaku dalam masyarakat, tetapi membantu khalayak melihat gambaran yang lebih lengkap merangkumi cabaran sebenar, usaha tindak balas yang sedang dijalankan, serta jalan ke hadapan yang lebih membina.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Pengamal media muda dan pelajar kewartawanan disarankan agar sentiasa mengutamakan ketepatan fakta berbanding kepantasan semata, mengasah kepekaan membaca emosi serta bahasa tubuh subjek dan terus belajar menerusi bimbingan mentor berpengalaman. Pada masa yang sama, organisasi media wajar memperkukuh sistem sokongan kesihatan mental agar kebajikan wartawan dan jurugambar di lapangan sentiasa terpelihara.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Kolokium Kewartawanan dalam talian ke-54 berakhir dengan ucapan penghargaan kepada moderator, Nur Amira Afrina dan tiga panel jemputan, diikuti sesi bergambar maya bersama penasihat program, Azlinawati Ngainon, ketua projek, Jasmyn Zamri, barisan panel dan peserta. Majlis ditutup oleh pengacara, Melissa Ibrahim.
+        </p>
+      `
+    }
+  };
+
   window.openNewsPlusArticle = function(id) {
+    const article = newsPlusArticlesData[id];
     const directoryView = document.getElementById('newsplus-directory-view');
     const articleView = document.getElementById('newsplus-article-view');
     const articleContent = document.getElementById('newsplus-article-content');
 
-    if (!directoryView || !articleView || !articleContent) return;
+    if (!article || !directoryView || !articleView || !articleContent) return;
 
     articleContent.innerHTML = `
-      <button onclick="closeNewsPlusArticle()" class="back-btn">
+      <button onclick="closeNewsPlusArticle()" class="back-btn" style="margin-bottom: 1.5rem;">
         &larr; Back to News+ Directory
       </button>
-      <span class="feature-badge">NEWS+ EXCLUSIVE</span>
-      <h1 class="article-headline" style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.8rem; margin: 1rem 0 0.5rem;">Special Feature Article</h1>
-      <p style="color: #64748b; font-size: 0.85rem; font-weight: 600;">Published November 2026 • NewsCamp 7.0 Editorial Desk</p>
+      <span class="feature-badge">${article.badge}</span>
+      <h1 class="article-headline" style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.8rem; margin: 1rem 0 0.5rem;">${article.headline}</h1>
+      <p style="color: #64748b; font-size: 0.85rem; font-weight: 600;">${article.meta}</p>
+      
+      ${article.mainImage ? `
+        <figure style="margin: 1.5rem 0 2rem;">
+          <img src="${article.mainImage}" alt="${article.headline}" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
+          <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
+            ${article.mainCaption}
+          </figcaption>
+        </figure>
+      ` : ''}
+
       <hr style="margin: 1.5rem 0; border: none; border-top: 1px solid #e2e8f0;">
-      <div class="article-full-body">
-        <p style="line-height: 1.8; color: #334155;">Full article text content and multimedia elements for item (${id}) will be displayed here.</p>
-      </div>
+      
+      <p class="lead-paragraph" style="font-weight: 600; font-size: 1.1rem; line-height: 1.7; color: #0f172a;">
+        ${article.lead}
+      </p>
+
+      ${article.body}
     `;
 
     directoryView.style.display = 'none';
