@@ -724,7 +724,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'newsplus-1': {
       badge: 'LAPORAN RAPPORTEUR • SESI KEDUA',
       headline: 'Penceritaan Visual, Ketepatan Detik dan Ketahanan Mental dalam Kewartawanan Foto',
-      meta: 'SHAH ALAM | 03 NOVEMBER 2026 • Oleh Ammar Afif',
+      meta: 'SHAH ALAM | 09 DISEMBER 2026 • Oleh Ammar Afif',
       mainImage: 'assets/rapporteur_bm_sesi2.jpg',
       mainCaption: 'Panel jemputan, Aizuddin Saad (kanan) dan Moderator, Nur Amira Afrina Muhammad Hafizul Feisal (kiri) membincangkan penceritaan visual, susunan foto dan kewartawanan penyelesaian ketika sesi kedua e-Kolokium Kewartawanan ke-54.',
       lead: 'Sesi kedua e-Kolokium Kewartawanan ke-54 anjuran pelajar tahun akhir Sarjana Muda Komunikasi Massa (Kepujian) Kewartawanan, Fakulti Komunikasi dan Pengajian Media, Universiti Teknologi MARA (UiTM) Shah Alam yang berlangsung pada 3 November 2026 memberi tumpuan kepada peranan kritikal penceritaan visual dalam landskap media moden.',
@@ -832,7 +832,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'newsplus-2': {
       badge: 'LAPORAN RAPPORTEUR • KESELURUHAN SESI',
       headline: 'Merangkul Solusi, Etika dan Kemanusiaan dalam Kewartawanan Moden',
-      meta: 'SHAH ALAM | 03 NOVEMBER 2026 • Oleh Ammar Afif',
+      meta: 'SHAH ALAM | 09 DISEMBER 2026 • Oleh Ammar Afif',
       mainImage: 'assets/rapporteur_bm_keseluruhan.jpg',
       mainCaption: 'Sesi bergambar maya barisan panel jemputan, moderator Nur Amira Afrina, penasihat program Azlinawati Ngainon, ketua projek Jasmyn Zamri serta jawatankuasa penganjur e-Kolokium Kewartawanan ke-54.',
       lead: 'e-Kolokium Kewartawanan ke-54 yang berlangsung pada 3 November 2026 melalui siaran langsung YouTube telah melabuhkan tirainya dengan penuh bermakna. Program anjuran pelajar tahun akhir kewartawanan Universiti Teknologi MARA (UiTM) Shah Alam ini menghimpunkan tiga tokoh pengamal media berpengalaman dari dalam dan luar negara.',
