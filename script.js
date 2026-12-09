@@ -618,8 +618,6 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'E-COLLOQUIUM COVERAGE',
       headline: 'Bridging the Helplessness Gap Through Evidence-Based Solutions Journalism',
       meta: 'SHAH ALAM | 03 NOVEMBER 2026 • By Syahira Afzanizam',
-      mainImage: 'assets/eq_news1.jpg',
-      mainCaption: 'The organising committee, advisor and moderator pose for a group photo after the 54th Journalism e-Colloquium at UiTM Shah Alam on 3 November 2026.',
       lead: 'The biannual Journalism e-Colloquium organised by final-year Journalism students returned for its 54th edition, discussing solutions journalism and how photojournalism contributes to shaping the future of journalism.',
       body: `
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
@@ -629,6 +627,13 @@ document.addEventListener('DOMContentLoaded', () => {
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
           With the theme <strong>"Enough Bad News? Rethinking Journalism Through Solutions and Visual Storytelling"</strong>, the 54th Journalism e-Colloquium addressed topics ranging from the importance of solutions journalism to the impact of photos and multimedia in storytelling.
         </p>
+
+        <figure style="margin: 2rem 0; text-align: center;">
+          <img src="assets/eq_news1.jpg" alt="54th Journalism e-Colloquium Group Photo" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
+          <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
+            The organising committee, advisor and moderator pose for a group photo after the 54th Journalism e-Colloquium at UiTM Shah Alam on 3 November 2026.
+          </figcaption>
+        </figure>
         
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
           Featured panelists included experienced photojournalists Aizuddin Saad and Shamsharin Shamsudin, alongside Kyuwon Lee, Training and Curriculum Manager at the Solutions Journalism Network.
@@ -689,15 +694,6 @@ document.addEventListener('DOMContentLoaded', () => {
         <span class="feature-badge">${article.badge}</span>
         <h1 class="article-headline" style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.8rem; margin: 1rem 0 0.5rem;">${article.headline}</h1>
         <p style="color: #64748b; font-size: 0.85rem; font-weight: 600;">${article.meta}</p>
-        
-        ${article.mainImage ? `
-          <figure style="margin: 1.5rem 0 2rem;">
-            <img src="${article.mainImage}" alt="${article.headline}" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
-            <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
-              ${article.mainCaption}
-            </figcaption>
-          </figure>
-        ` : ''}
 
         <hr style="margin: 1.5rem 0; border: none; border-top: 1px solid #e2e8f0;">
         
@@ -722,23 +718,28 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const newsPlusArticlesData = {
     'newsplus-1': {
-      badge: 'LAPORAN RAPPORTEUR • SESI KEDUA',
+      badge: 'LAPORAN PELAPOR • SESI KEDUA',
       headline: 'Penceritaan Visual, Ketepatan Detik dan Ketahanan Mental dalam Kewartawanan Foto',
-      meta: 'SHAH ALAM | 09 DISEMBER 2026 • Oleh Ammar Afif',
-      mainImage: 'assets/rapporteur_bm_sesi2.jpg',
-      mainCaption: 'Panel jemputan, Aizuddin Saad (kanan) dan Moderator, Nur Amira Afrina Muhammad Hafizul Feisal (kiri) membincangkan penceritaan visual, susunan foto dan kewartawanan penyelesaian ketika sesi kedua e-Kolokium Kewartawanan ke-54.',
+      meta: 'SHAH ALAM | 03 NOVEMBER 2026 • Oleh Ammar Afif',
       lead: 'Sesi kedua e-Kolokium Kewartawanan ke-54 anjuran pelajar tahun akhir Sarjana Muda Komunikasi Massa (Kepujian) Kewartawanan, Fakulti Komunikasi dan Pengajian Media, Universiti Teknologi MARA (UiTM) Shah Alam yang berlangsung pada 3 November 2026 memberi tumpuan kepada peranan kritikal penceritaan visual dalam landskap media moden.',
       body: `
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
           Sesi ini menampilkan <strong>Nur Amira Afrina Muhammad Hafizul Feisal</strong>, wartawan <em>Ekonomi Rakyat</em> sebagai moderator serta panel jemputan, <strong>Mohd Aizuddin Akmal Saad</strong>, wartawan foto ternama. Sepanjang perkongsian tersebut, beliau yang mesra disapa Aizuddin berkongsi pengalaman sebenar di lapangan dengan memberi fokus kepada beberapa aspek utama dalam penghasilan karya kewartawanan foto:
         </p>
 
-        <ul style="line-height: 1.8; color: #334155; margin: 1rem 0 1.25rem 1.5rem;">
+        <ul style="line-height: 1.8; color: #334155; margin: 1rem 0 1.5rem 1.5rem;">
           <li>Penceritaan yang kemas.</li>
           <li>Kepekaan membaca gerak geri subjek.</li>
           <li>Empati terhadap komuniti sasar.</li>
           <li>Ketahanan mental dalam menghasilkan karya foto.</li>
         </ul>
+
+        <figure style="margin: 2rem 0; text-align: center;">
+          <img src="assets/rapporteur_bm_sesi2.jpg" alt="Panel jemputan Aizuddin Saad dan Moderator Nur Amira Afrina" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
+          <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
+            Panel jemputan, Aizuddin Saad (kanan) dan Moderator, Nur Amira Afrina Muhammad Hafizul Feisal (kiri) membincangkan penceritaan visual, susunan foto dan kewartawanan penyelesaian ketika sesi kedua e-Kolokium Kewartawanan ke-54.
+          </figcaption>
+        </figure>
 
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
           Pengisian sesi ini memberi gambaran yang lebih efektif dan praktikal kepada para peserta tentang realiti sebenar dunia penceritaan visual serta cabaran bertugas di lapangan. Antara objektif utama e-kolokium yang diadakan secara dalam talian ini termasuk:
@@ -830,16 +831,21 @@ document.addEventListener('DOMContentLoaded', () => {
       `
     },
     'newsplus-2': {
-      badge: 'LAPORAN RAPPORTEUR • KESELURUHAN SESI',
+      badge: 'LAPORAN KESELURUHAN',
       headline: 'Merangkul Solusi, Etika dan Kemanusiaan dalam Kewartawanan Moden',
-      meta: 'SHAH ALAM | 09 DISEMBER 2026 • Oleh Ammar Afif',
-      mainImage: 'assets/rapporteur_bm_keseluruhan.jpg',
-      mainCaption: 'Sesi bergambar maya barisan panel jemputan, moderator Nur Amira Afrina, penasihat program Azlinawati Ngainon, ketua projek Jasmyn Zamri serta jawatankuasa penganjur e-Kolokium Kewartawanan ke-54.',
+      meta: 'SHAH ALAM | 03 NOVEMBER 2026 • Oleh Ammar Afif',
       lead: 'e-Kolokium Kewartawanan ke-54 yang berlangsung pada 3 November 2026 melalui siaran langsung YouTube telah melabuhkan tirainya dengan penuh bermakna. Program anjuran pelajar tahun akhir kewartawanan Universiti Teknologi MARA (UiTM) Shah Alam ini menghimpunkan tiga tokoh pengamal media berpengalaman dari dalam dan luar negara.',
       body: `
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
           Dikendalikan oleh moderator <strong>Nur Amira Afrina Muhammad Hafizul Feisal</strong>, kolokium kali ini menampilkan perkongsian daripada <strong>Kyuwon Lee</strong>, <strong>Mohd Aizuddin Akmal Saad</strong> dan <strong>Shamshahrin Shamsudin</strong> dalam merungkai masa depan kewartawanan penyelesaian, penceritaan visual, serta etika kewartawanan dalam era digital.
         </p>
+
+        <figure style="margin: 2rem 0; text-align: center;">
+          <img src="assets/rapporteur_bm_keseluruhan.jpg" alt="Sesi bergambar maya e-Kolokium Kewartawanan ke-54" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
+          <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
+            Sesi bergambar maya barisan panel jemputan, moderator Nur Amira Afrina, penasihat program Azlinawati Ngainon, ketua projek Jasmyn Zamri serta jawatankuasa penganjur e-Kolokium Kewartawanan ke-54.
+          </figcaption>
+        </figure>
 
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
           Secara keseluruhannya, kolokium ini dianjurkan untuk memberi pendedahan kepada peserta tentang praktik kewartawanan yang lebih seimbang, beretika dan berteraskan nilai kemanusiaan. Antara objektif utama keseluruhan program ini merangkumi:
@@ -921,15 +927,6 @@ document.addEventListener('DOMContentLoaded', () => {
       <span class="feature-badge">${article.badge}</span>
       <h1 class="article-headline" style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.8rem; margin: 1rem 0 0.5rem;">${article.headline}</h1>
       <p style="color: #64748b; font-size: 0.85rem; font-weight: 600;">${article.meta}</p>
-      
-      ${article.mainImage ? `
-        <figure style="margin: 1.5rem 0 2rem;">
-          <img src="${article.mainImage}" alt="${article.headline}" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
-          <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
-            ${article.mainCaption}
-          </figcaption>
-        </figure>
-      ` : ''}
 
       <hr style="margin: 1.5rem 0; border: none; border-top: 1px solid #e2e8f0;">
       
